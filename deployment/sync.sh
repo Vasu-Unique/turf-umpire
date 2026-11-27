@@ -48,7 +48,7 @@ apache2ctl configtest
 
 # Reload Apache
 echo "[5/5] Reloading Apache..."
-systemctl reload apache2
+sudo service apache2 restart
 
 echo "======================================"
 echo "      DEPLOYMENT SUCCESSFUL!"
