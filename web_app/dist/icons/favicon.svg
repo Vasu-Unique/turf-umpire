@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A4A37"/>
+      <stop offset="100%" stop-color="#153D2D"/>
+    </linearGradient>
+    <linearGradient id="limeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E4F768"/>
+      <stop offset="100%" stop-color="#D8F044"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Base background with rounded corners -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- Subtle pitch crease lines -->
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#225A43" stroke-width="4" stroke-dasharray="8 8" opacity="0.6"/>
+  <circle cx="256" cy="256" r="170" fill="none" stroke="#1E4D3B" stroke-width="3"/>
+
+  <!-- Ground turf arc -->
+  <path d="M 80 400 Q 256 430 432 400" fill="none" stroke="#D8F044" stroke-width="6" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- Wickets / Stumps in central shield -->
+  <g filter="url(#shadow)">
+    <!-- Horizontal Bails -->
+    <rect x="186" y="162" width="60" height="12" rx="6" fill="url(#limeGrad)"/>
+    <rect x="266" y="162" width="60" height="12" rx="6" fill="url(#limeGrad)"/>
+
+    <!-- Left Stump -->
+    <rect x="194" y="180" width="16" height="150" rx="8" fill="#F2F3ED"/>
+    <!-- Middle Stump -->
+    <rect x="248" y="176" width="16" height="154" rx="8" fill="url(#limeGrad)"/>
+    <!-- Right Stump -->
+    <rect x="302" y="180" width="16" height="150" rx="8" fill="#F2F3ED"/>
+  </g>
+
+  <!-- Cricket ball accent on bottom right -->
+  <g filter="url(#shadow)">
+    <circle cx="340" cy="305" r="42" fill="url(#limeGrad)"/>
+    <!-- Seam of ball -->
+    <path d="M 314 285 Q 340 305 366 325" fill="none" stroke="#153D2D" stroke-width="4" stroke-dasharray="3 3"/>
+    <path d="M 316 283 Q 342 303 368 323" fill="none" stroke="#153D2D" stroke-width="1.5"/>
+  </g>
+
+  <!-- Turf Umpire TU monogram / label -->
+  <g filter="url(#shadow)">
+    <circle cx="175" cy="305" r="38" fill="#153D2D" stroke="url(#limeGrad)" stroke-width="4"/>
+    <text x="175" y="315" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="900" fill="#D8F044" text-anchor="middle">TU</text>
+  </g>
+</svg>

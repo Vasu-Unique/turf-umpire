@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A4A37"/>
+      <stop offset="100%" stop-color="#153D2D"/>
+    </linearGradient>
+    <linearGradient id="limeGradM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E4F768"/>
+      <stop offset="100%" stop-color="#D8F044"/>
+    </linearGradient>
+    <filter id="shadowM" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Full-bleed background for maskable icon -->
+  <rect width="512" height="512" fill="url(#bgM)"/>
+
+  <!-- Centered inside 80% safe zone circle (diameter 409px) -->
+  <g transform="translate(0, 0)">
+    <!-- Pitch crease circles -->
+    <circle cx="256" cy="256" r="185" fill="none" stroke="#225A43" stroke-width="3" stroke-dasharray="7 7" opacity="0.6"/>
+    <circle cx="256" cy="256" r="150" fill="none" stroke="#1E4D3B" stroke-width="2.5"/>
+
+    <!-- Ground turf arc -->
+    <path d="M 120 375 Q 256 400 392 375" fill="none" stroke="#D8F044" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+
+    <!-- Wickets / Stumps -->
+    <g filter="url(#shadowM)">
+      <!-- Horizontal Bails -->
+      <rect x="194" y="174" width="54" height="11" rx="5.5" fill="url(#limeGradM)"/>
+      <rect x="264" y="174" width="54" height="11" rx="5.5" fill="url(#limeGradM)"/>
+
+      <!-- Stumps -->
+      <rect x="202" y="190" width="14" height="130" rx="7" fill="#F2F3ED"/>
+      <rect x="249" y="186" width="14" height="134" rx="7" fill="url(#limeGradM)"/>
+      <rect x="296" y="190" width="14" height="130" rx="7" fill="#F2F3ED"/>
+    </g>
+
+    <!-- Ball -->
+    <g filter="url(#shadowM)">
+      <circle cx="330" cy="298" r="36" fill="url(#limeGradM)"/>
+      <path d="M 308 280 Q 330 298 352 316" fill="none" stroke="#153D2D" stroke-width="3.5" stroke-dasharray="3 3"/>
+      <path d="M 310 278 Q 332 296 354 314" fill="none" stroke="#153D2D" stroke-width="1.5"/>
+    </g>
+
+    <!-- TU Monogram -->
+    <g filter="url(#shadowM)">
+      <circle cx="182" cy="298" r="32" fill="#153D2D" stroke="url(#limeGradM)" stroke-width="3.5"/>
+      <text x="182" y="307" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="900" fill="#D8F044" text-anchor="middle">TU</text>
+    </g>
+  </g>
+</svg>
